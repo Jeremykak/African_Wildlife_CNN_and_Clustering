@@ -1,0 +1,4 @@
+Task / Model,Key Config,Accuracy,Macro Precision,Macro Recall,Macro F1,Silhouette / ARI
+Supervised: Baseline CNN,"3x Conv+Pool, Dense(128), Adam lr=0.001, 10 epochs",0.6681,0.6809,0.6689,0.6688,N/A
+Supervised: Improved CNN (MobileNetV2),MobileNetV2 (frozen) + GAP + Dropout(0.3) + Dense(128),0.9425,0.943,0.9425,0.9427,N/A
+Unsupervised: K-Means (k=4),1280-dim MobileNetV2 GAP embeddings (no labels used),N/A,N/A,N/A,N/A,"Sil=0.1129, ARI=0.6547"
